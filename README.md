@@ -1,2 +1,2 @@
 # mon-premier-projet
-Mon premier projet GitHub
+**Mon premier** projet *GitHub*
